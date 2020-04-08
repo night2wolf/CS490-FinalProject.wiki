@@ -7,7 +7,7 @@ General set up and problem discovery
 * Wiki
 * Model research and comparisons
 
-### Shubh
+### Shubh Mukherjee
 * Dataset organization
 * Environment initialization (getting UMKC lab computer set up for processing)
 
@@ -15,6 +15,6 @@ General set up and problem discovery
 * Preprocessing research whose findings included:
   * Gaussian Noise
 
-### Murali
+### Murali Krishna Sai Chukka
 * Additional model research
 * Data augmentation techniques
