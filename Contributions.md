@@ -7,7 +7,7 @@ General set up and problem discovery
 * Wiki
 * Model research and comparisons
 
-### Shubh Mukherjee
+### Shubhabrata Mukherjee
 * Dataset organization
 * Environment initialization (getting UMKC lab computer set up for processing)
 
