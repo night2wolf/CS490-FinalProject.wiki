@@ -13,7 +13,7 @@ General set up and problem discovery
 
 ### Trevor Klinkenberg
 * Preprocessing research whose findings included:
-* * Gaussian Noise
+  * Gaussian Noise
 
 ### Murali
 * Additional model research
