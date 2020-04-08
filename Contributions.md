@@ -14,6 +14,8 @@ General set up and problem discovery
 ### Trevor Klinkenberg
 * Preprocessing research whose findings included:
   * Gaussian Noise
+* Deep learning model class
+
 
 ### Murali Krishna Sai Chukka
 * Additional model research
