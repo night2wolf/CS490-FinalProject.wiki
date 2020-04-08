@@ -4,6 +4,17 @@ This document will serve as a contribution tracker for each of the project's mem
 General set up and problem discovery
 
 ### Landon Volkmann
+* Wiki
+* Model research and comparisons
+
 ### Shubh
+* Dataset organization
+* Environment initialization (getting UMKC lab computer set up for processing)
+
 ### Trevor Klinkenberg
+* Preprocessing research whose findings included:
+* * Gaussian Noise
+
 ### Murali
+* Additional model research
+* Data augmentation techniques
