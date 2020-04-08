@@ -2,7 +2,7 @@ Welcome to team 2's wiki!
 
 ## Team Members
 * Landon Volkmann
-* Shubh Mukherjee
+* Shubhabrata Mukherjee
 * Trevor Klinkenberg
 * Murali Krishna Sai Chukka
 
