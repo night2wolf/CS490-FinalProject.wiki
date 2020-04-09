@@ -9,6 +9,7 @@ General set up and problem discovery
 
 ### Shubhabrata Mukherjee
 * Dataset organization
+  * Training data preparation
 * Environment initialization (getting UMKC lab computer set up for processing)
 
 ### Trevor Klinkenberg
