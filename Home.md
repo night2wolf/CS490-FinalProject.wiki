@@ -7,7 +7,9 @@ Welcome to team 2's wiki!
 * Murali Krishna Sai Chukka
 
 ## Problem
-Object Localization
+The problem is divided into two main tasks:
+A.	Object classification: Identifying the type/class of an Image.
+B.	Object Localization: Localization of the identified object in the image.
 
 ## Implementation
 Keras
