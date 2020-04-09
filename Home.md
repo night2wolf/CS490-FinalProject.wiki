@@ -16,3 +16,6 @@ Keras
 
 ## Model
 YOLOv3
+
+## Acknowledgments
+We thank Fei-Fei Li, Andrej Karpathy, and Justin Johnson for providing this dataset to Kaggle as part of their cs231n course at Stanford university http://cs231n.stanford.edu/
