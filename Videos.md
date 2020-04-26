@@ -8,3 +8,4 @@ This increment was primarily about set up, problem narrowing, and some extremely
 This increment is where the rubber really met the road. We spent a lot of our time transforming our dataset to get it in a form that our model could understand. After that, there was some considerable effort required to get our environment such that our model could even train. At the moment, our model's predictions are little nonsensical, but we're excited to play with the parameters and augment the data to improve our model's accuracy. We seem to be on track to complete the project by the semester deadline, and we couldn't be more pleased.
 
 ### Video Link
+   Iteration 2 -- https://youtu.be/xByNUS8yOKw
