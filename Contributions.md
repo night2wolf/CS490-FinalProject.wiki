@@ -21,3 +21,21 @@ General set up and problem discovery
 ### Murali Krishna Sai Chukka
 * Additional model research
 * Data augmentation techniques
+
+## Increment 2 Contribution Breakdown
+
+Implementing the model.
+
+### Landon Volkmann
+* Environment set up
+* More model research
+* Data transformation into Pascal VOC form
+* Tutorial documentation
+
+## Increment 3 Contribution Breakdown
+
+Perfecting the model
+
+### Landon Volkmann
+* Documentation polishing
+* Power Point edits
